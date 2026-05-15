@@ -18,7 +18,7 @@
     "@gitpreflight/convex": "workspace:*",
     "@gitpreflight/core": "workspace:*",
     "ai": "^6.0.68",
-    "better-auth": "1.4.9",
+    "better-auth": "1.6.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "convex": "^1.31.7",
